@@ -10,7 +10,7 @@ readme = "README.md"
 python =  ">=3.10,<4.0"
 numpy = ">=1.22"
 scikit-learn = "^1.5.2"
-pyaraucaria = {git = "https://github.com/araucaria-project/pyaraucaria.git"}
+pyaraucaria = {git = "https://github.com/araucaria-project/pyaraucaria.git", branch = "fits_pack"}
 aiofile = "^3.9.0"
 
 
