@@ -31,7 +31,7 @@ class AbstractCycleTime(ABC):
         "zb08": [5, 3, 1, 0.05],
         "jk15": [4, 2, 1, 1, 0.1, 0.1],
         "wk06": [5, 3, 1, 0.05],
-        "wg25": [1],
+        "wg25": [1, 1, 1, 1, 1, 1, 1],
         "dev": [1, 1, 1, 1, 1, 1, 1],
         "sim": [1, 1, 1, 1, 1, 1, 1],
         "default": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]}
@@ -85,7 +85,7 @@ class AbstractCycleTime(ABC):
         try:
             return json.loads(data)
         except (ValueError, json.JSONDecodeError, TypeError):
-            logger.warning("Can not decode json data")
+            logger.warning(f"Can not decode json data: {data}")
             return None
 
     @staticmethod
